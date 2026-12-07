@@ -1,24 +1,3 @@
-// #include<iostream>
-// using namespace std;
-
-// void PrintArray(int arr[],int size){
-// for (int index = 0; index <= size-1; index++)
-// {
-//     /* code */
-//     cout << arr[index] << " " ;
-// }
-// cout << endl;
-
-// }
-
-// int main(){
-// int arr[]={10,20,30,40};
-// PrintArray(arr,4);
-
-     
-// }
-
-
 
 #include<iostream>
 using namespace std; 
