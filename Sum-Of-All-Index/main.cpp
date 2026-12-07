@@ -11,6 +11,6 @@ int main(){
         sum+=index[arr];
         
     }
-    cout << "Sum of Index = " << sum << endl ;
+    cout << "Sum of Index = " << sum << endl  ;
      
 }
